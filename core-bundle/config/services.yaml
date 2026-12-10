@@ -401,6 +401,7 @@ services:
         public: true
         arguments:
             - '@event_dispatcher'
+            - '@contao.filesystem.virtual_registry'
 
     contao.filesystem.file_download_helper:
         class: Contao\CoreBundle\Filesystem\FileDownloadHelper
